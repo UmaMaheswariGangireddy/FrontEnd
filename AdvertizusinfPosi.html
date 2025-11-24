@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advertizment templet</title>
+
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vp;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            height: 450px;
+            width: 650px;
+            border: 2px solid black;
+            position: relative;
+        }
+        .food{
+            position: absolute;
+        }
+        .coke{
+            height: 300px;
+            right: 10px;
+            top: 20px;
+            z-index: 1;
+            
+        }
+        .fries{
+            height: 260px;
+            left: 80px;
+            top: 120px;
+            z-index: 1;
+        }
+        .burger{
+            height: 250px;
+            left: 180px;
+            top: 160px;
+            z-index: 4;
+        }
+        .circle{
+            border: 2px solid black;
+            border-radius: 50%;
+            position: absolute;
+            height: 100px;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: red;
+            color: white;
+            right: 0;
+            bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="./coke.jpeg" class="food coke">
+        <img src="./frenchfries.jpeg" class="food fries">
+        <img src="https://image.similarpng.com/file/similarpng/original-picture/2020/04/Floating-burger-PNG.png" class="food burger">
+        <div class="circle">$2<div>
+    </div>
+</body>
+</html>

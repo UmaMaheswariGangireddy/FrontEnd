@@ -1,0 +1,27 @@
+.pages{
+    height:100vh;
+    width:98vw;
+     /* border:solid;  */
+    background-attachment:fixed;
+    background-size: 900px 600px;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.page-1{
+    background-image:url("https://images.pexels.com/photos/32692429/pexels-photo-32692429.jpeg");
+}
+.page-2{
+    background-image:url("https://images.pexels.com/photos/1028225/pexels-photo-1028225.jpeg");
+}
+.page-3{
+    background-image:url("https://images.pexels.com/photos/2286895/pexels-photo-2286895.jpeg");
+}
+.page-4{
+    background-image:url("https://images.pexels.com/photos/165553/pexels-photo-165553.jpeg");
+}
+.page-5{
+    background-image:url("https://images.pexels.com/photos/2623675/pexels-photo-2623675.jpeg");
+}
+.page-6{
+    background-image:url("https://images.pexels.com/photos/8343731/pexels-photo-8343731.jpeg");
+}
